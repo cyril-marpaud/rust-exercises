@@ -40,7 +40,7 @@ keywords = ["training", "rust", "exercises"]
 license = "CC-BY-NC-SA-4.0"
 publish = false
 readme = "README.md"
-repository = "https://gitlab.com/hay-stack/bashroom/rust/rust-exercises"
+repository = "git@gitlab.com:hay-stack/bashroom/rust/rust-exercises.git"
 version = "0.1.0"
 
 # Competency attested for each crate whose required tests pass at least partly, worded to follow "A démontré une maîtrise complète" or "partielle".

@@ -22,6 +22,7 @@
 //! - Run the program and experiment:
 //!   - Provide valid answers.
 //!   - Try triggering errors: give unexpected input, interrupt the quiz, or simulate file access errors.
+//!   - A few question files are provided in `data/` for test purposes: change the file name in `play()` to load one of them.
 //!
 //! This will help you understand how the quiz works and identify where panic-worthy behavior must be replaced by proper error handling.
 //!

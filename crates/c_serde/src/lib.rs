@@ -54,7 +54,7 @@
 //! - Use `serde_json` to deserialize data into a vector of `City` instances.
 //!
 //! ## Step 4: Implementing Ord and Displaying Results
-//! - Implement `Ord` for `Temp` using the [`total_cmp`](https://doc.rust-lang.org/std/primitive.f64.html#method.total_cmp) method on floating-point numbers.
+//! - Implement [`Ord`](https://doc.rust-lang.org/stable/std/cmp/trait.Ord.html) (which, in turn, requires [`Eq`](https://doc.rust-lang.org/stable/std/cmp/trait.Eq.html)) for `Temp` using the [`total_cmp`](https://doc.rust-lang.org/std/primitive.f64.html#method.total_cmp) method on floating-point numbers.
 //! - Utilize [`min_by_key()`](https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.min_by_key) and [`max_by_key()`](https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.max_by_key) to find and display the names and temperatures of the hottest and coldest cities
 //!
 //!   <details>

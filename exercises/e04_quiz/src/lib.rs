@@ -6,6 +6,19 @@
 //! ## Step 0: Try the Quiz Application
 //! - Create a binary entry point at `src/bin/main.rs`.
 //! - Inside it, call the `play()` function from the quiz module.
+//!   `main.rs` is compiled as a separate crate that depends on this library: `crate::` refers to the binary itself, so reach the module through the library's name instead.
+//!
+//!     <details>
+//!     <summary>Calling <code>play()</code> from <code>main.rs</code></summary>
+//!
+//!     ```ignore
+//!     fn main() {
+//!         e04_quiz::e04_1_quiz::play();
+//!     }
+//!     ```
+//!
+//!     </details>
+//!
 //! - Run the program and experiment:
 //!   - Provide valid answers.
 //!   - Try triggering errors: give unexpected input, interrupt the quiz, or simulate file access errors.
